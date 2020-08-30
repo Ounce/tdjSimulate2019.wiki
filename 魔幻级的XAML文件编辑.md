@@ -1,1 +1,1 @@
-什么时候出现事件编辑器，没准！不可预测！
+Visual Studio 2019及Blend for Visual Studio2019环境下，什么时候出现事件编辑器，没准！不可预测！
