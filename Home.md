@@ -1,1 +1,2 @@
-Welcome to the tdjSimulate2019 wiki!
+# 模型定义原则
+视图模型提供绘图、编辑时需要的数据和参数。
