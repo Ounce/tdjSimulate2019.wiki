@@ -1,0 +1,7 @@
+# 纵断面比例图 Profile Polyline
+
+纵断面比例图采用Polyline形式，在SlopeViewModel中定义BeginPoint和EndPoint。
+
+将第一个Slope的BeginPoint和所有Slope的EndPoint添加到Polyline的Points中形成Polyline的。
+
+当需要删除一个Slope时需要先将其EndPoint先从Points中删除。直接删除Slope可能也可以。
