@@ -2,7 +2,7 @@
 
 纵断面比例图采用Polyline形式，在SlopeViewModel中定义BeginPoint和EndPoint。
 
-在ProfileViewModel中维护Slopes中的BeginPoint和EndPoint。不打算再SlopeViewModel中定义HorizontalScale和VerticalScale。
+-在ProfileViewModel中维护Slopes中的BeginPoint和EndPoint。不打算再SlopeViewModel中定义HorizontalScale和VerticalScale。-
 
 将第一个Slope的BeginPoint和所有Slope的EndPoint添加到Polyline的Points中形成Polyline的。
 
