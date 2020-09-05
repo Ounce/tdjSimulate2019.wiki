@@ -7,3 +7,5 @@
 将第一个Slope的BeginPoint和所有Slope的EndPoint添加到Polyline的Points中形成Polyline的。
 
 当需要删除一个Slope时需要先将其EndPoint先从Points中删除。直接删除Slope可能也可以。
+
+ProfileViewModel定义了Polyline属性的同时也将其Polints以PolylinePoints之名开放。
