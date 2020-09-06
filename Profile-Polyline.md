@@ -1,9 +1,16 @@
 # 纵断面比例图 Profile Polyline
 
+## Polyline的Points
+
 在ProfileViewModel中定义Polyline类，并仪PolylinePoints暴露其Points。
 
 在SlopeViewModel定义BeginPoint和EndPoint，并将其添加到Points，其后通过修改这两个Point达到修改Polyline的目的是不能实现的，修改EndPoint和BeginPoint时，Polyline没反应。
 
 据此，还是在ProfileViewModel中通过SlopesCollectionChanged和SlopePropertyChanged维护Points比较合理。
 
+## Polyline的垂直位置
+
+设置VerticalAlignment，目前仅有Center。
+
+在ProfileViewModel中计算Y坐标时。
 
