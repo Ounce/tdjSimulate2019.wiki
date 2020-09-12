@@ -1,6 +1,7 @@
 # TranslateTransform(平移变化)：
 
 包含X、Y 两种属性，以原来的对象为坐标原点(0,0),然后向X轴、Y轴进行平移变换。
+
   <Canvas>
          <Image Canvas.Top="160" Canvas.Left="140" Source="sun.jpg" Opacity="0.5"></Image>
          <Image Canvas.Top="160" Canvas.Left="140"  Source="sun.jpg">
