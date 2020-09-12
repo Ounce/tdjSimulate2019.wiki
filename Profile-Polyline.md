@@ -1,10 +1,10 @@
 # 纵断面比例图 Profile Polyline
 
-Polyline所需的比例等参数、显示位置需要调用类进行赋值。
+采用Polyline格式显示纵断面比例图，一般高程比例较小，使纵断面变化明显。易于查看。
 
-ProfileViewModel类提供了Length、MaxAltitude和MinAltitude，可以据此计算出Polyline图形的大小，并据此计算比例。
+ProfileViewModel可以设置FullSize，根据参数height和width设置比例，并以图形的HorizontalAlignment和VertialAlignment由ProfileViewModel进行计算充满画布时（Full尺寸）的位置，并计算Points的各点坐标。
 
-也可以赋值Canvas的ActualHeight和ActualWidth，以及图形的HorizontalAlignment和VertialAlignment由ProfileViewModel进行计算充满画布时（Full尺寸）的比例和位置，并计算Points的各点坐标。
+ProfileViewModel类提供了Length、MaxAltitude和MinAltitude，可以据此计算出Polyline图形的大小。
 
 非Full尺寸图形应在修改Scale后重新计算Points。
 
@@ -16,11 +16,11 @@ Polyline格式的纵断面图在ProfileViewModel中定义。并以PolylinePoints
 
 据此，还是在ProfileViewModel中通过SlopesCollectionChanged和SlopePropertyChanged维护Points比较合理。
 
-
-
 ## Polyline的垂直位置
 
 设置VerticalAlignment，目前仅有Center。
 
-在ProfileViewModel中计算Y坐标时。
+在ProfileViewModel中计算Y坐标时。按照 - Altitude * Scale.Vertical计算，这样会计算出一个很大的负值。
+
+计算Points的坐标时，应同时更新TranslateTransform的坐标。
 
