@@ -5,7 +5,7 @@
 
 ## 构造函数
 <html>
-<table style="margin-left:auto;margin-right:auto;rules=rows;align=right">
+<table style="margin-left:auto;margin-right:auto;">
 <tr>
 <td>
 ProfileViewModel()
