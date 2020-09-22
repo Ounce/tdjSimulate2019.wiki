@@ -35,11 +35,23 @@ ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初�
                  计算Polyline等图形使用的比例。分为Horizontal和Vertical，为了使纵断面显示明显，Horizontal和Vertical比例不同。
              </td>
         </tr>
+<tr>
+ <td>
+  HorizontalAlignment和VerticalAlignment
+ </td>
+ <td>
+  水平和垂直对齐，Polyline对其方式。
+ </td>
+</tr>
+<tr>
+ <td>
+  PolylineOriginPoint
+ </td>
+<td>
+  按照对齐方式和图形画布的Height和Width计算的图形左上角的坐标，应使用Translate的坐标进行设置图形画布的位置。
+ </td>
+</tr>
     </table>
 </html>
-
-HorizontalAlignment和VerticalAlignment，水平和垂直对齐，Polyline对其方式。
-
-PolylineOriginPoint，按照对齐方式和图形画布的Height和Width计算的图形左上角的坐标，应使用Translate的坐标进行设置图形画布的位置。
 
 ## 方法
