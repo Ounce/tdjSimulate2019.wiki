@@ -51,6 +51,14 @@ ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初�
   按照对齐方式和图形画布的Height和Width计算的图形左上角的坐标，应使用Translate的坐标进行设置图形画布的位置。
  </td>
 </tr>
+<tr>
+<td>
+ Slopes
+</td>
+<td>
+ 纵断面的各个坡段。
+</td>
+</tr>
     </table>
 </html>
 
