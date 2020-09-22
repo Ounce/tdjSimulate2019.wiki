@@ -1,0 +1,3 @@
+#ProfileViewModelCollection类
+
+将多个ProfileViewModel封装在Items中。
