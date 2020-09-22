@@ -97,3 +97,16 @@ MaxAltitude、MinAltitude
 </html>
 
 ## 方法
+
+<html>
+<table style="margin-left:auto;margin-right:auto;">
+<tr>
+<td>
+SetPolylineFullSize(double, double)
+</td>
+<td>
+将Polyline设置为充满画布。
+</td>
+</tr>
+</table>
+</html>
