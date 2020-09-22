@@ -116,5 +116,13 @@ UpdatePoints()
 以Slopes参数重新计算Polyline的Points。
 </td>
 </tr>
+<tr>
+<td>
+UpdateMaxMinAltitude()
+</td>
+<td>
+更新MaxAltitude和MinAltitude。
+</td>
+</tr>
 </table>
 </html>
