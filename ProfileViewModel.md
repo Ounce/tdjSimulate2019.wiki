@@ -2,3 +2,21 @@
 封装了纵断面数据，数据保存在Slopes（ObservableCollection<Slope>）中。
 
 提供Polyline，并通过PolylinePoints引用其Points。
+
+## 构造函数
+
+ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初始化工作。实例化部分属性、赋初值。
+
+## 属性
+
+Polyline，按一定比例表示纵断面的Polyline。
+
+PolylinePoints，Polyline的Points。
+
+Scale，计算Polyline等图形使用的比例。分为Horizontal和Vertical，为了使纵断面显示明显，Horizontal和Vertical比例不同。
+
+HorizontalAlignment和VerticalAlignment，水平和垂直对齐，Polyline对其方式。
+
+PolylineOriginPoint，按照对齐方式和图形画布的Height和Width计算的图形左上角的坐标，应使用Translate的坐标进行设置图形画布的位置。
+
+## 方法
