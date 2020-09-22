@@ -75,6 +75,14 @@ Length
 重新计算纵断面的总长度。
 </td>
 </tr>
+<tr>
+<td>
+MaxAltitude、MinAltitude
+</td>
+<td>
+该纵断面的最大和最小高程。
+</td>
+</tr>
     </table>
 </html>
 
