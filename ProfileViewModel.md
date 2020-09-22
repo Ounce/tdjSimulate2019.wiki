@@ -108,5 +108,13 @@ SetPolylineFullSize(double, double)
 将Polyline设置为充满画布。
 </td>
 </tr>
+<tr>
+<td>
+UpdatePoints()
+</td>
+<td>
+以Slopes参数重新计算Polyline的Points。
+</td>
+</tr>
 </table>
 </html>
