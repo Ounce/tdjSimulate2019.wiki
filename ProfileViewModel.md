@@ -59,6 +59,22 @@ ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初�
  纵断面的各个坡段。
 </td>
 </tr>
+<tr>
+<td>
+GradeUnit
+</td>
+<td>
+纵断面坡度单位，公制‰，此值为1000，英制为%，此值为100。
+</td>
+</tr>
+<tr>
+<td>
+Length
+</td>
+<td>
+重新计算纵断面的总长度。
+</td>
+</tr>
     </table>
 </html>
 
