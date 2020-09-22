@@ -18,12 +18,16 @@ ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初�
              <td>
                  按一定比例表示纵断面的Polyline。
              </td>
+</tr>
+<tr>
              <td>
                  PolylinePoints
              </td>
              <td>
                  Polyline的Points。
              </td>
+</tr>
+<tr>
              <td>
                  Scale
              </td>
