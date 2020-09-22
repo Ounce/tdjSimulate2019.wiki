@@ -128,7 +128,7 @@ UpdateMaxMinAltitude()
 ReadXML(XmlElement)
 </td>
 <td>
-读取纵断面，保存在XmlElement节点下。
+从XML格式文件读取纵断面，保存在XmlElement节点下。
 </td>
 </table>
 </html>
