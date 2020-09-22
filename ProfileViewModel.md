@@ -124,5 +124,11 @@ UpdateMaxMinAltitude()
 更新MaxAltitude和MinAltitude。
 </td>
 </tr>
+<td>
+ReadXML(XmlElement)
+</td>
+<td>
+读取纵断面，保存在XmlElement节点下。
+</td>
 </table>
 </html>
