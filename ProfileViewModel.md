@@ -4,8 +4,18 @@
 提供Polyline，并通过PolylinePoints引用其Points。
 
 ## 构造函数
-
-ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初始化工作。实例化部分属性、赋初值。
+<html>
+<table style="margin-left:auto;margin-right:auto;">
+<tr>
+<td>
+ProfileViewModel()
+</td>
+<td>
+创建一个ProfileViewModel实例，并进行必要的初始化工作。实例化部分属性、赋初值。同时绑定SlopesCollectionChanged，以响应Slopes的变化。
+</td>
+</tr>
+</table>
+</html>
 
 ## 属性
 
@@ -64,7 +74,7 @@ ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初�
 GradeUnit
 </td>
 <td>
-纵断面坡度单位，公制‰，此值为1000，英制为%，此值为100。
+纵断面坡度单位，公制‰，此值为1000；英制为%，此值为100。
 </td>
 </tr>
 <tr>
@@ -83,6 +93,7 @@ MaxAltitude、MinAltitude
 该纵断面的最大和最小高程。
 </td>
 </tr>
+
     </table>
 </html>
 
