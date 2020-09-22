@@ -93,8 +93,7 @@ MaxAltitude、MinAltitude
 该纵断面的最大和最小高程。
 </td>
 </tr>
-
-    </table>
+</table>
 </html>
 
 ## 方法
