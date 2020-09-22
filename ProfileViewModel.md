@@ -9,6 +9,19 @@ ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初�
 
 ## 属性
 
+<html>
+    <table style=”margin-left:auto; margin-right:auto;">
+        <tr>
+             <td>
+                 Polyline
+             </td>
+             <td>
+按一定比例表示纵断面的Polyline。
+             </td>
+        </tr>
+    </table>
+</html>
+
 Polyline，按一定比例表示纵断面的Polyline。
 
 PolylinePoints，Polyline的Points。
