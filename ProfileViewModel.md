@@ -16,17 +16,23 @@ ProfileViewModel(), 创建一个ProfileViewModel实例，并进行必要的初�
                  Polyline
              </td>
              <td>
-按一定比例表示纵断面的Polyline。
+                 按一定比例表示纵断面的Polyline。
+             </td>
+             <td>
+                 PolylinePoints
+             </td>
+             <td>
+                 Polyline的Points。
+             </td>
+             <td>
+                 Scale
+             </td>
+             <td>
+                 计算Polyline等图形使用的比例。分为Horizontal和Vertical，为了使纵断面显示明显，Horizontal和Vertical比例不同。
              </td>
         </tr>
     </table>
 </html>
-
-Polyline，按一定比例表示纵断面的Polyline。
-
-PolylinePoints，Polyline的Points。
-
-Scale，计算Polyline等图形使用的比例。分为Horizontal和Vertical，为了使纵断面显示明显，Horizontal和Vertical比例不同。
 
 HorizontalAlignment和VerticalAlignment，水平和垂直对齐，Polyline对其方式。
 
