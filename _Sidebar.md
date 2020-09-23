@@ -4,6 +4,6 @@
 
 [Point](Point)
 
-**Model **
+**Model**
 
 [ProfileViewModel](ProfileViewModel)
