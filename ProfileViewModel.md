@@ -1,6 +1,8 @@
-# ProfileViewModel
+# ProfileViewModel类
 
-封装了纵断面数据，数据保存在Slopes（ObservableCollection\<Slope\>）中。
+这个类封装了纵断面数据，数据保存在Slopes（ObservableCollection\<Slope\>）中。
+
+在构造函数中绑定了SlopesCollectionChanged委托，用于响应Slopes各项的变化，在SlopesCollectionChanged的Add事件处理中为Slopes各项绑定了SlopePropertyChanged委托，用于处理Slope的属性变化。
 
 提供Polyline，并通过PolylinePoints引用其Points。
 
