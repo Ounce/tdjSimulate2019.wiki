@@ -58,7 +58,7 @@ ProfileViewModel()
   PolylineOriginPoint
  </td>
 <td>
-  按照对齐方式和图形画布的Height和Width计算的图形左上角的坐标，应使用Translate的坐标进行设置图形画布的位置。
+  按照对齐方式和图形画布的Height和Width计算的图形左上角的坐标，应使用TranslateTransform进行设置图形画布的位置。
  </td>
 </tr>
 <tr>
