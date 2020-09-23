@@ -1,3 +1,3 @@
 #ProfileViewModelCollection类
 
-将多个ProfileViewModel封装在Items中。
+将多个[ProfileViewModel](ProfileViewModel)封装在Items中。
