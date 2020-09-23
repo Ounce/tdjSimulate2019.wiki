@@ -8,4 +8,4 @@
 
 [ProfileViewModel](ProfileViewModel)
 
-[Profile Polyline](Profile Polyline)
+[Profile Polyline](ProfilePolyline)
