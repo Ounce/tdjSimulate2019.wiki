@@ -108,7 +108,7 @@ MaxAltitude、MinAltitude
 SetPolylineFullSize(double, double)
 </td>
 <td>
-将Polyline设置为充满画布。
+将Polyline设置为充满画布。按照形参中画布的height和width计算充满画布时需要的比例，再按此比例计算Polyline各点的坐标，最后计算画布显示窗口左上角的坐标（PolylineOriginPoint）。
 </td>
 </tr>
 <tr>
