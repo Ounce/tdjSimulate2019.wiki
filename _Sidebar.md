@@ -4,7 +4,7 @@
 
 [Point](Point)
 
-[使用 DataTemplate 绘图](使用 DataTemplate 绘图)
+[使用 DataTemplate 绘图](使用DataTemplate绘图)
 
 **Model**
 
