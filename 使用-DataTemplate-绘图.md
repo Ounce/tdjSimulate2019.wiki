@@ -1,0 +1,1 @@
+[使用 DataTemplate 绘图](https://docs.microsoft.com/zh-cn/archive/msdn-magazine/2009/september/charting-with-datatemplates)
