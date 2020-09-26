@@ -1,0 +1,6 @@
+# 纵断面坡段表ProfileSlopeTable
+
+这个表显示各坡段的坡度和长度。
+
+在SlopeViewModel类中定义坡度标签GradeLabel、长度标签LengthLabel、坡段线GradeLine、起点间隔线BeginLine和终点间隔线EndLine。
+
