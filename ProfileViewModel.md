@@ -4,7 +4,9 @@
 
 在构造函数中绑定了SlopesCollectionChanged委托，用于响应Slopes各项的变化，在SlopesCollectionChanged的Add事件处理中为Slopes各项绑定了SlopePropertyChanged委托，用于处理Slope的属性变化。
 
-提供Polyline，并通过PolylinePoints引用其Points。
+提供Polyline，并通过PolylinePoints引用其Points。这些Point的计算不在SlopeViewModel中，在ProfileViewModel计算并赋值给Points中相应的Point。
+
+此类还提供坡度表的各项Line和Label，这些控件在SlopeViewModel中定义，并根据EndMileage和EndAltitude进行更新。详见[SlopeTable](SlopeTable)。
 
 ## 构造函数
 <html>
