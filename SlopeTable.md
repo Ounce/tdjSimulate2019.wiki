@@ -2,6 +2,8 @@
 
 纵断面图底部一般要求有一个纵断面**坡度表**，表内有坡度长度。
 
-在SlopeViewModel中定义BeginLine、EndLine、GradeLine、GradeLabel和LengthLable。这些控件需要在Xaml文件中定义一个Rectangle，并将其LineWidth，Top、Bottom赋值给ProfileViewModel中相应的属性。
+这个表需要在Xaml文件中定义一个Rectangle，并将其线宽、颜色等绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
 
-使用时，在Xaml文件中定一个Rectangle，并在cs文件中赋值给ProfileViewModel的SlopeRectangle。各项参数绑定到一个SlopeTableOption的类实例上。此类实例应是ProfileviewModel的属性。
+在SlopeViewModel中定义BeginLine、EndLine、GradeLine、GradeLabel和LengthLable。这些控件根据Rectangle的位置，显示在相应的位置上。
+
+使用时，在Xaml文件中定一个Rectangle的Top值赋值给ProfileViewModel的SlopeTableTop。
