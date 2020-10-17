@@ -119,4 +119,9 @@
 
 运行结果：
 
+github的wiki无法插入图片，试了很多办法都不灵。
+
+总之，实现了Doc文中的功能。
+
+**但是，这是我想要的吗？这个不是在Canvas中实现的，难道不画在Canvas中？**
 [[docDataTemolate.jpg]]
