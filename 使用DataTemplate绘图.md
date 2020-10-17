@@ -116,3 +116,5 @@
             Items1.ItemsSource = doodadPresenter;
         }
     }
+
+运行结果：
