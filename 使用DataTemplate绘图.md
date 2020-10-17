@@ -46,3 +46,60 @@
             </ItemsControl.ItemsPanel>
         </ItemsControl>
     </Grid>
+
+类代码：
+using System;
+using System.Collections.Generic;
+using System.Collections.ObjectModel;
+using System.Text;
+using tdjWpfClassLibrary;
+
+namespace dataTemplate
+{
+    public class Doodad : NotifyPropertyChanged
+    {
+        public string ModelName
+        {
+            get { return _modelName; }
+            set
+            {
+                if (value != _modelName)
+                {
+                    _modelName = value;
+                    OnPropertyChanged("ModelName");
+                }
+            }
+        }
+        private string _modelName;
+
+        public double BaseCost
+        {
+            get { return _baseCost; }
+            set
+            {
+                if (value != _baseCost)
+                {
+                    _baseCost = value;
+                    OnPropertyChanged("BaseCost");
+                }
+            }
+        }
+        private double _baseCost;
+
+        public Doodad(string name, double cost)
+        {
+            _modelName = name;
+            _baseCost = cost;
+        }
+    }
+
+    public class DoodadCollection : ObservableCollection<Doodad>
+    {
+        public DoodadCollection()
+        {
+            Add(new Doodad("abe", 23.3));
+            Add(new Doodad("abe1", 23.3));
+            Add(new Doodad("abe2", 43.3));
+        }
+    }
+}
