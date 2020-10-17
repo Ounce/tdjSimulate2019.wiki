@@ -20,7 +20,7 @@
 
     <Grid>
         <ItemsControl x:Name="Items1"
-
+    
     VerticalAlignment="Center">
             <ItemsControl.ItemTemplate>
                 <DataTemplate>
@@ -118,3 +118,5 @@
     }
 
 运行结果：
+
+[运行结果图](Images/docDataTemolate.jpg)
