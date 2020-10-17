@@ -50,57 +50,57 @@
 类代码：
 
     using System;
-using System.Collections.Generic;
-using System.Collections.ObjectModel;
-using System.Text;
-using tdjWpfClassLibrary;
-
-namespace dataTemplate
-{
-    public class Doodad : NotifyPropertyChanged
+    using System.Collections.Generic;
+    using System.Collections.ObjectModel;
+    using System.Text;
+    using tdjWpfClassLibrary;
+    
+    namespace dataTemplate
     {
-        public string ModelName
+        public class Doodad : NotifyPropertyChanged
         {
-            get { return _modelName; }
-            set
+            public string ModelName
             {
-                if (value != _modelName)
+                get { return _modelName; }
+                set
                 {
-                    _modelName = value;
-                    OnPropertyChanged("ModelName");
+                    if (value != _modelName)
+                    {
+                        _modelName = value;
+                        OnPropertyChanged("ModelName");
+                    }
                 }
             }
-        }
-        private string _modelName;
-
-        public double BaseCost
-        {
-            get { return _baseCost; }
-            set
+            private string _modelName;
+    
+            public double BaseCost
             {
-                if (value != _baseCost)
+                get { return _baseCost; }
+                set
                 {
-                    _baseCost = value;
-                    OnPropertyChanged("BaseCost");
+                    if (value != _baseCost)
+                    {
+                        _baseCost = value;
+                        OnPropertyChanged("BaseCost");
+                    }
                 }
             }
+            private double _baseCost;
+    
+            public Doodad(string name, double cost)
+            {
+                _modelName = name;
+                _baseCost = cost;
+            }
         }
-        private double _baseCost;
-
-        public Doodad(string name, double cost)
+    
+        public class DoodadCollection : ObservableCollection<Doodad>
         {
-            _modelName = name;
-            _baseCost = cost;
+            public DoodadCollection()
+            {
+                Add(new Doodad("abe", 23.3));
+                Add(new Doodad("abe1", 23.3));
+                Add(new Doodad("abe2", 43.3));
+            }
         }
     }
-
-    public class DoodadCollection : ObservableCollection<Doodad>
-    {
-        public DoodadCollection()
-        {
-            Add(new Doodad("abe", 23.3));
-            Add(new Doodad("abe1", 23.3));
-            Add(new Doodad("abe2", 43.3));
-        }
-    }
-}
