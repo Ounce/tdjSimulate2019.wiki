@@ -104,3 +104,15 @@
             }
         }
     }
+
+后台代码：
+
+    public partial class MainWindow : Window
+    {
+        public DoodadCollection doodadPresenter = new DoodadCollection();
+        public MainWindow()
+        {
+            InitializeComponent();
+            Items1.ItemsSource = doodadPresenter;
+        }
+    }
