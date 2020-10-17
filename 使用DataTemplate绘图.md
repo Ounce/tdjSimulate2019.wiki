@@ -119,4 +119,4 @@
 
 运行结果：
 
-[运行结果图](Images/docDataTemolate.jpg)
+[[docDataTemolate.jpg]]
