@@ -128,4 +128,4 @@ github的wiki无法插入图片，试了很多办法都不灵。
 
 **这种方式无法控制Line的位置，竖线的Y值与前一个有关联。**
 
-换一个方式，在Canvas中定义。
+换一个方式，在Canvas中定义。[参考](https://www.cnblogs.com/ywei221/p/4570689.html)
