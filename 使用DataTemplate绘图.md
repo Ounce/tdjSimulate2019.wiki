@@ -125,3 +125,7 @@ github的wiki无法插入图片，试了很多办法都不灵。
 
 **但是，这是我想要的吗？这个不是在Canvas中实现的，难道不画在Canvas中？**
 [[docDataTemolate.jpg]]
+
+**这种方式无法控制Line的位置，竖线的Y值与前一个有关联。**
+
+换一个方式，在Canvas中定义。
