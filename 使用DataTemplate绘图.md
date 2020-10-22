@@ -129,3 +129,26 @@ github的wiki无法插入图片，试了很多办法都不灵。
 **这种方式无法控制Line的位置，竖线的Y值与前一个有关联。**
 
 换一个方式，在Canvas中定义。[参考](https://www.cnblogs.com/ywei221/p/4570689.html)
+
+在Xaml文件中使用DataTemplate绘图：
+
+        <!-- 坡度表的 分割线 和 坡度线 线段-->
+        <ItemsControl x:Name="ItemsControl2" ItemsSource="{Binding}" Grid.Row="1">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <Canvas Grid.Row="1"/>
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                     <Path Stroke="Red" StrokeThickness="2">
+                        <Path.Data>
+                            <GeometryGroup FillRule="EvenOdd">
+                                <LineGeometry StartPoint="{Binding SlopeTableRightTop}" EndPoint="{Binding SlopeTableRightBottom}"/>
+                                <LineGeometry StartPoint="{Binding SlopeTableLeftTop}" EndPoint="{Binding SlopeTableRightBottom}"/>
+                            </GeometryGroup>
+                        </Path.Data>
+                    </Path>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
