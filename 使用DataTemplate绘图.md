@@ -152,3 +152,27 @@ github的wiki无法插入图片，试了很多办法都不灵。
                 </DataTemplate>
             </ItemsControl.ItemTemplate>
         </ItemsControl>
+
+这种方式在DataTemplate节点中只接受一个内容，多个内容可以使用StackPenel或Grid等容器控件。但是控制这些控件的位置比较难。
+
+在DataTemplate中设置Label的方式，比较特别，因为控制Label的位置方式较特别：
+
+        <!--坡度表的 长度 标签-->
+        <ItemsControl x:Name="ItemsControl4" ItemsSource="{Binding}" Grid.Row="1">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <Canvas Grid.Row="1"/>
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemContainerStyle>
+                <Style TargetType="ContentPresenter">
+                    <Setter Property="Canvas.Left" Value="{Binding Path=X1}" />
+                    <Setter Property="Canvas.Top" Value="0" />
+                </Style>
+            </ItemsControl.ItemContainerStyle>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <Label Content="{Binding X2}" Height="100" HorizontalContentAlignment="Left" Width="{Binding Width}" Margin="0" VerticalContentAlignment="Bottom"/>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
