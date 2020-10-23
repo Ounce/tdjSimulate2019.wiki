@@ -26,10 +26,6 @@ DataTemplate的使用，参见[使用DataTemplate绘图](使用DataTemplate绘�
 
 除此以外，还可以混用上述各种方法。
 
-这个表需要在Xaml文件中定义一个Rectangle，并将其线宽、颜色等绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
+在Xaml文件中定义的Rectangle要置于一个Grid行中，这样在计算参数时既可简化，Top为0，Bottom为Rectangle的Height。其线宽、颜色等可绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
 
 ProfileViewModel的SlopeTableOption绑定到窗口中进行编辑。
-
-在SlopeViewModel中定义BeginLine、EndLine、GradeLine、GradeLabel和LengthLable。这些控件根据Rectangle的位置，显示在相应的位置上。
-
-使用时，在Xaml文件中定一个Rectangle的Top值赋值给ProfileViewModel的SlopeTableTop。
