@@ -14,7 +14,15 @@
 
 ## 2.前台由DataTemplate和Converter自动生成
 
+这个方式与第1个不同之处在于使用Conerter计算坡度线的坐标，从而避免了向SlopeviewModel传递坡度表的高度。
+
 ## 3.后台生成
+
+这个方式在SlopeviewModel中定义分割线、坡度线、长度标签和坡度标签，并计算各项参数，然后将他们添加到Canvas中。
+
+
+
+除此以外，还可以混用上述各种方法。
 
 这个表需要在Xaml文件中定义一个Rectangle，并将其线宽、颜色等绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
 
