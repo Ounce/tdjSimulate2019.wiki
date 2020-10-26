@@ -38,7 +38,7 @@ DataTemplate借助ItemsControl可以设置坡段间的分割线（采用EndMilea
 
 Converter还可以计算两个Label的Width、分割线的起止点坐标。
 
-Converter需要多个参数时参见[WPF多值绑定及多值转换（MultiBinding和IMultiValueConverter）]https://blog.csdn.net/weixin_30785593/article/details/102420331)
+Converter需要多个参数时参见[WPF多值绑定及多值转换(MultiBinding和IMultiValueConverter)](https://blog.csdn.net/weixin_30785593/article/details/102420331)
 
 <br/>
 
