@@ -26,6 +26,18 @@ DataTemplate的使用，参见[使用DataTemplate绘图](使用DataTemplate绘�
 
 除此以外，还可以混用上述各种方法。
 
+<br/>
+
+## DataTemplate的设置
+
+DataTemplate借助ItemsControl可以设置坡段间的分割线（采用EndMileage计算）、坡度标签（GradeLabel）、坡段长度标签（LengthLabel）和坡度线。其中，坡度线的起止点的坐标需要由Converter或后台计算。
+
+## Converter
+
+使用Converter设置坡度线的坐标，否则需要将SlopeTableRectangle的高度赋值给SlopeViewModel，它才能计算出坡度线的起止点的坐标，因为坡度有平坡、反坡和顺坡，坡度决定坡段线的起止坐标不同。
+
+Converter还可以计算两个Label的Width、分割线的起止点坐标。
+
 在Xaml文件中定义的Rectangle要置于一个Grid行中，这样在计算参数时既可简化，Top为0，Bottom为Rectangle的Height。其线宽、颜色等可绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
 
 ProfileViewModel的SlopeTableOption绑定到窗口中进行编辑。
