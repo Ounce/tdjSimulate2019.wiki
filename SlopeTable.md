@@ -38,6 +38,10 @@ DataTemplate借助ItemsControl可以设置坡段间的分割线（采用EndMilea
 
 Converter还可以计算两个Label的Width、分割线的起止点坐标。
 
+Converter需要多个参数时参见[WPF—多值转换器IMultiValueConverter](https://blog.csdn.net/xuhuo1234/article/details/107599936)
+
+<br/>
+
 在Xaml文件中定义的Rectangle要置于一个Grid行中，这样在计算参数时既可简化，Top为0，Bottom为Rectangle的Height。其线宽、颜色等可绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
 
 ProfileViewModel的SlopeTableOption绑定到窗口中进行编辑。
