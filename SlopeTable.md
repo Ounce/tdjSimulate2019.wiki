@@ -52,6 +52,8 @@ Converter需要多个参数时参见[WPF多值绑定及多值转换(MultiBinding
 
 * SlopeTableLeftTop、 SlopeTableLeftCenter、SlopeTableLeftBottom、 SlopeTableRightTop、SlopeTableRightCenter、SlopeTableRightBottom（Point，只读）：表示坡度表单元格的各个角及垂直中点的坐标。这些参数是X1、X2、SlopeTableTop、SlopeTableBottom另一种表示。例如：SlopeTableLeftTop -> new Point(X1, SlopeTableTop)。需要在X1等参数中发送SlopeTableLeftTop更新消息。
 
+* SlopeTableGradeLineStartPoint、SlopeTableGradeLineEndPoint（Point，只读）：坡度表的坡度线的坐标，为LineGeometry使用。
+
 * Width（double，只读）：坡段的宽度（Length * HorizontalScale）。用于LengthLabel和GradeLabel等。
 
 * SlopeTableLengthLabelAlignment（Alignment，只读）
