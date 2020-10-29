@@ -42,6 +42,34 @@ Converter需要多个参数时参见[WPF多值绑定及多值转换(MultiBinding
 
 <br/>
 
+## 坡度表各个参数的计算
+
+坡度表的内容有：分隔线、坡度线、坡度标签和长度标签。
+
+为了适应不同前台设计，坡度表各项参数有：
+
+* X1、X2、SlopeTableTop、SlopeTableBottom（double）：表示坡度表单元格的左上和右下角的坐标。
+
+* SlopeTableLeftTop、 SlopeTableLeftCenter、SlopeTableLeftBottom、 SlopeTableRightTop、SlopeTableRightCenter、SlopeTableRightBottom（Point）：表示坡度表单元格的各个角及垂直中点的坐标。这些参数是X1、X2、SlopeTableTop、SlopeTableBottom另一种表示。例如：SlopeTableLeftTop -> new Point(X1, SlopeTableTop)。需要在X1等参数中发送SlopeTableLeftTop更新消息。
+
+* Width（double）：坡段的宽度（Length * HorizontalScale）。用于LengthLabel和GradeLabel等。
+
+* SlopeTableLengthLabelAlignment（Alignment）
+
+* SlopeTableGradeLabelAlignment（Alignment）
+
+* SlopeTableEndLine（Line）
+
+* SlopeTableGradeLine（Line）
+
+X1、X2和Width是其他底部表格也会用到的。是根据BeginMileage、EndMileage和Length属性中计算的。
+
+SlopeTableTop和SlopeTableBottom需要程序赋值的。一般在MainWindows.xaml.cs的MainWindow()中赋值。
+
+其他参数原则上，只读属性由基本参数发送更新消息，由系统调取只读参数的Get函数更新。可读写属性由基本属性计算并更新，自动触发更新消息。
+
+
+
 在Xaml文件中定义的Rectangle要置于一个Grid行中，这样在计算参数时既可简化，Top为0，Bottom为Rectangle的Height。其线宽、颜色等可绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
 
 ProfileViewModel的SlopeTableOption绑定到窗口中进行编辑。
