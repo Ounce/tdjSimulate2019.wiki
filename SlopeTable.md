@@ -10,6 +10,8 @@
 
 DataTemplate的使用，参见[使用DataTemplate绘图](使用DataTemplate绘图)。
 
+**即使用参数，又使用Line，是不是参数太多引起的速度慢？注释掉不使用的属性代码。**
+
 ## 1.前台使用DataTemplate和后台计算共同完成
 
 前台使用DataTemplate绑定后台计算的参数生成分割线、坡度和长度标签。坡度线需要表框的高度赋值给SlopeViewModel，并且要保证表框高度的改变能及时反映到SlopeviewModel中。
