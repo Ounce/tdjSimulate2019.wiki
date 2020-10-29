@@ -48,19 +48,19 @@ Converter需要多个参数时参见[WPF多值绑定及多值转换(MultiBinding
 
 为了适应不同前台设计，坡度表各项参数有：
 
-* X1、X2、SlopeTableTop、SlopeTableBottom（double）：表示坡度表单元格的左上和右下角的坐标。
+* X1、X2、SlopeTableTop、SlopeTableBottom（double，读写）：表示坡度表单元格的左上和右下角的坐标。
 
-* SlopeTableLeftTop、 SlopeTableLeftCenter、SlopeTableLeftBottom、 SlopeTableRightTop、SlopeTableRightCenter、SlopeTableRightBottom（Point）：表示坡度表单元格的各个角及垂直中点的坐标。这些参数是X1、X2、SlopeTableTop、SlopeTableBottom另一种表示。例如：SlopeTableLeftTop -> new Point(X1, SlopeTableTop)。需要在X1等参数中发送SlopeTableLeftTop更新消息。
+* SlopeTableLeftTop、 SlopeTableLeftCenter、SlopeTableLeftBottom、 SlopeTableRightTop、SlopeTableRightCenter、SlopeTableRightBottom（Point，只读）：表示坡度表单元格的各个角及垂直中点的坐标。这些参数是X1、X2、SlopeTableTop、SlopeTableBottom另一种表示。例如：SlopeTableLeftTop -> new Point(X1, SlopeTableTop)。需要在X1等参数中发送SlopeTableLeftTop更新消息。
 
-* Width（double）：坡段的宽度（Length * HorizontalScale）。用于LengthLabel和GradeLabel等。
+* Width（double，只读）：坡段的宽度（Length * HorizontalScale）。用于LengthLabel和GradeLabel等。
 
-* SlopeTableLengthLabelAlignment（Alignment）
+* SlopeTableLengthLabelAlignment（Alignment，只读）
 
-* SlopeTableGradeLabelAlignment（Alignment）
+* SlopeTableGradeLabelAlignment（Alignment，只读）
 
-* SlopeTableEndLine（Line）
+* SlopeTableEndLine（Line，读写）
 
-* SlopeTableGradeLine（Line）
+* SlopeTableGradeLine（Line，读写）
 
 X1、X2和Width是其他底部表格也会用到的。是根据BeginMileage、EndMileage和Length属性中计算的。
 
