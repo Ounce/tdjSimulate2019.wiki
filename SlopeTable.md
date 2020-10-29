@@ -68,8 +68,10 @@ SlopeTableTop和SlopeTableBottom需要程序赋值的。一般在MainWindows.xam
 
 其他参数原则上，只读属性由基本参数发送更新消息，由系统调取只读参数的Get函数更新。可读写属性由基本属性计算并更新，自动触发更新消息。
 
+## Rectangle的设置
 
+在Xaml文件中定义的Rectangle可以设置在一个Grid行中，也可以设置在一个Canvas中。设置在Canvas时，不能使用DataTemplate，无法将DataTemplate中的Line和Label定位到Canvas中，Rectangle的Top可以通过Canvas.GetTop函数获得。设置在Grid中可以使用DataTemplate，Rectangle的位置只能是手动定位。线宽、颜色等可绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
 
-在Xaml文件中定义的Rectangle要置于一个Grid行中，这样在计算参数时既可简化，Top为0，Bottom为Rectangle的Height。其线宽、颜色等可绑定到ProfileViewModel中的SlopeTableOption属性中对应的属性。
+## Option的编辑
 
 ProfileViewModel的SlopeTableOption绑定到窗口中进行编辑。
