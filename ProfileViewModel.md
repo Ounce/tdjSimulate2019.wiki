@@ -16,7 +16,7 @@
 ProfileViewModel()
 </td>
 <td>
-创建一个ProfileViewModel实例，并进行必要的初始化工作。实例化部分属性、赋初值。同时绑定SlopesCollectionChanged，以响应Slopes的变化。
+创建一个ProfileViewModel实例，并进行必要的初始化工作。实例化部分属性、赋初值。同时绑定SlopesCollectionChanged，以响应Slopes数组的变化。还定义并绑定了SlopePropertyChanged，以响应Slope属性的变化，例如：EndMileage改变时，同时改变下一个Slope的BeginMileage。
 </td>
 </tr>
 </table>
@@ -31,7 +31,7 @@ ProfileViewModel()
                  Polyline
              </td>
              <td>
-                 按一定比例表示纵断面的Polyline。
+                 按一定比例表示纵断面的Polyline。（部分分支删除了Polyline，在XAML文件中采用DataTemplate方式使用Line）
              </td>
 </tr>
 <tr>
@@ -39,7 +39,7 @@ ProfileViewModel()
                  PolylinePoints
              </td>
              <td>
-                 Polyline的Points。
+                 Polyline的Points。（部分分支删除了Polyline，在XAML文件中采用DataTemplate方式使用Line）
              </td>
 </tr>
 <tr>
