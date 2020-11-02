@@ -2,7 +2,7 @@
 
 这个类封装了纵断面数据，数据保存在Slopes（ObservableCollection\<Slope\>）中。
 
-在构造函数中绑定了SlopesCollectionChanged委托，用于响应Slopes各项的变化，在SlopesCollectionChanged的Add事件处理中为Slopes各项绑定了SlopePropertyChanged委托，用于处理Slope的属性变化。
+在构造函数中绑定了SlopesCollectionChanged委托，用于响应Slopes各项的变化，在SlopesCollectionChanged的Add事件处理中为Slopes各项绑定了SlopePropertyChanged委托，用于处理Slope的属性变化，例如：EndMileage改变时，同时改变下一个Slope的BeginMileage。
 
 提供Polyline，并通过PolylinePoints引用其Points。这些Point的计算不在SlopeViewModel中，在ProfileViewModel计算并赋值给Points中相应的Point。
 
@@ -16,7 +16,7 @@
 ProfileViewModel()
 </td>
 <td>
-创建一个ProfileViewModel实例，并进行必要的初始化工作。实例化部分属性、赋初值。同时绑定SlopesCollectionChanged，以响应Slopes数组的变化。还定义并绑定了SlopePropertyChanged，以响应Slope属性的变化，例如：EndMileage改变时，同时改变下一个Slope的BeginMileage。
+创建一个ProfileViewModel实例，并进行必要的初始化工作。实例化部分属性、赋初值。同时绑定SlopesCollectionChanged，以响应Slopes数组的变化。
 </td>
 </tr>
 </table>
