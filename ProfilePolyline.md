@@ -1,5 +1,7 @@
 # 纵断面比例图 Profile Polyline
 
+部分分支删除了Polyline，改用Line代替，在XAML文件中使用DataTemplate显示Line。此文中还有一些其他有用信息。
+
 采用Polyline格式显示纵断面比例图，一般高程比例较小，使纵断面变化明显。易于查看。
 
 ProfileViewModel可以设置FullSize，根据参数height和width设置比例，并以图形的HorizontalAlignment和VertialAlignment由ProfileViewModel进行计算充满画布时（Full尺寸）的位置，并计算Points的各点坐标。
