@@ -1,6 +1,6 @@
 # 纵断面比例图 Profile Polyline
 
-部分分支删除了Polyline，改用Line代替，在XAML文件中使用DataTemplate显示Line。此文中还有一些其他有用信息。
+**部分分支删除了Polyline，改用Line代替，在XAML文件中使用DataTemplate显示Line。此文中还有一些其他有用信息。**
 
 采用Polyline格式显示纵断面比例图，一般高程比例较小，使纵断面变化明显。易于查看。
 
