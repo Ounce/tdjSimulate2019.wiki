@@ -1,0 +1,13 @@
+# 高程Altitude
+
+高程即轨顶标高。
+
+## BeginAltitude和EndAltitude
+
+SlopeViewModel中定义了BeginAltitude和EndAltitude。BeginAltitude的改变会通过坡度Grade和长度Length更新EndAltitude，坡度Grade和长度Length也能更新EndAltitude，但是EndAltitude不能更新BeginAltitude、坡度Grade和长度Length。
+
+## 最大高程MaxAltitude和最小高程MinAltitude
+
+在ProfileViewModel和ProfileViewModelCollection定义，用于计算图形的位置和比例。
+
+在ProfileViewModel中，定义了更新机制，
