@@ -6,3 +6,8 @@
 
 以PolylineOriginPoint为LeftTop。
 
+以PolylineOriginPoint为起点按照Scale计算整数高程和里程的标线。
+
+里程标线：百米、十米，英制500尺、100尺。
+
+高程标线：米、分米；英制：英尺、英寸。
