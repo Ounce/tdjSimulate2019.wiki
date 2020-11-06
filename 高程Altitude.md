@@ -4,7 +4,9 @@
 
 ## BeginAltitude和EndAltitude
 
-SlopeViewModel中定义了BeginAltitude和EndAltitude。BeginAltitude的改变会通过坡度Grade和长度Length更新EndAltitude，坡度Grade和长度Length也能更新EndAltitude，但是EndAltitude不能更新BeginAltitude、坡度Grade和长度Length。
+SlopeViewModel中定义了BeginAltitude和EndAltitude。BeginAltitude的改变会通过坡度Grade和长度Length更新EndAltitude，坡度Grade和长度Length也能更新EndAltitude，但是EndAltitude通过坡度Grade和长度Length更新BeginAltitude。
+
+*更新机制：先判断新值是否与原值相同，如果相同，则不更新；与原值不同则赋值，并发送更新消息。*
 
 ## 最大高程MaxAltitude和最小高程MinAltitude
 
