@@ -29,6 +29,5 @@ HorizontalAlignment和VerticalAlignment。
         set
         {
             Left = value - Width;
-            OnPropertyChanged("Left")
         }
     } 
