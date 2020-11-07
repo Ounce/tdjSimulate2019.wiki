@@ -23,3 +23,12 @@ HorizontalAlignment和VerticalAlignment。
 赋值Left和Top，直接赋值。
 
 赋值Right、vCenter、hCenter和Bottom时，根据Width、Height和HorizontalAlignment、VerticalAlignment计算并赋值Left和Top。
+
+    public double Right
+    {
+        set
+        {
+            Left = value - Width;
+            OnPropertyChanged("Left")
+        }
+    } 
