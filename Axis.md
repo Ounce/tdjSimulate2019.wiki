@@ -36,6 +36,8 @@ UI(XMAL)绑定类，并自动显示。
 
 ## 类
 
+可直接使用的数轴类有两个：HorizontalAxis和VerticalAxis。这两个类都是由NumberAxis派生的。
+
 ### NumberAxis
 
 ### TickMarks
