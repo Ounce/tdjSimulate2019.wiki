@@ -89,3 +89,11 @@
 
 Add函数：只添加刻度线沿数轴方向的坐标。
 
+## Axis 项目
+
+在tdjSimulate2019中，用于Axis设计。
+
+该项目的类定义在tdjWpfClassLibrary中。
+
+在tdjSimulate2019解决方案中的axis分支中。
+
