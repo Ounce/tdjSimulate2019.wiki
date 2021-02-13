@@ -1,38 +1,85 @@
 # 绘图框的数轴
 
-数轴在不同比例时，能够自动选择适当的单位。
-
-数轴有大小两个不同单位。
-
-能够适应不用单位制，公制和英制。
+绘图区的坐标轴，标题（包括单位）、多种刻度、刻度数值。此项目中的坐标轴，主要是刻度值，其他由使用者在XAML文件中定义，或由转换器计算。
 
 数轴有水平（X轴）和垂直（Y轴）两种。
 
-数轴位置在图的四边。
+数轴位置固定,在图的四边，但是刻度与图形联动。
 
 数轴独立于图型，与图形不在同一个Canvas中，但其显示的刻度线与图形联动。
 
+为了不与其他功能的开发干扰，在tdjSimulate2019解决方案中新建一个Axis项目。专门设计Axis。
+数轴有大小两个不同单位。
+
 ## 用法
 
-环境为WPF。
+后台计算基本数据，即刻度线在数轴上的位置。
 
-类提供基本数据，刻度线的参数、线宽、线长等，其中线宽、颜色绑定到Option对话框内。
+前台采用数据模板的形式定义刻度线的外观，刻度单位的外观。
 
-UI(XMAL)绑定类，并自动显示。
+### 前台
 
-数轴：在WPF中定义一个Line。线宽、颜色等在XAML中定义。数轴的长度与显示区域的Height或Width绑定。
+定义一个数据模板显示刻度线，每个模板显示一种刻度线，单位不同、长度不同都需要单独的数据模板，在模板中绑定刻度线的位置、根据数轴的位置绑定刻度线的起点、并使用加法转换器定义刻度线的另一端位置；除刻度线的位置，还绑定线形参数，并定义线宽和颜色。绑定后台数据。
 
-**刻度线**：在XAML中定义一个Line的模板，X1或Y1与数轴原点绑定。
+刻度线的位置、标题、单位的选择均在前台定义。
 
-刻度线的方向、单位等在定义图框时确定；但是刻度线的长度由用户定义。
+每个数轴可以有多个单位。
 
-新建刻度线需要定义刻度线起始和终止的数值，这两个值是根据所绘图形的数值、比例确定的，是动态的。
+       xmlns:local1="clr-namespace:tdjWpfClassLibrary.Draw;assembly=tdjWpfClassLibrary" 
+       ......
 
-刻度单位可以有多个，定义图形时可根据图形种类、数据范围确定,刻度线的单位为相对数轴Title的数字单位。例如：高程，可定义两个刻度：米和分米。图形数据单位为米，两个刻度分别为1，0.1。
+    <Window.Resources>
+        <local1:ConverterPlus x:Key="ValuePlus"/>
+        <sys:Double x:Key="TickLength">-20</sys:Double>
+    </Window.Resources>
 
-## 确定单位
+        <ItemsControl x:Name="Ticks" ItemsSource="{Binding}">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <Canvas />
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <Line X1="{Binding }" Y1="{Binding ActualHeight, ElementName=PolylineCanvas}" X2="{Binding}"  Stroke="red" StrokeThickness="2">
+                        <Line.Y2>
+                            <MultiBinding Converter="{StaticResource ValuePlus}">
+                                <Binding Path="ActualHeight" ElementName="PolylineCanvas"/>
+                                <Binding Source="{StaticResource TickLength}" />
+                            </MultiBinding>
+                        </Line.Y2>
+                        <Line.RenderTransform>
+                            <TranslateTransform X="{Binding X, ElementName=ExistPolylineTranslate}" Y="{Binding Y, ElementName=ExistPolylineTranslate}"/>
+                        </Line.RenderTransform>
+                    </Line>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
 
-数轴单位、刻度单位用类使用者在定义图框时确定。
+#### 标签的定义
+
+标签用于显示刻度值，标签的宽度和高度在XAML中根据值的情况定义一个数值，不必绑定, 标签的内容要绑定后台数据。
+
+### 后台
+
+设置整个数轴（不是显示部分）的数据范围，并向其添加一个TIckMarks实例。该实例需定义一个刻度单位。
+
+            NumberAxis axis = new NumberAxis("高程（米）");
+            axis.AddTickMarks(1);
+            axis.SetValue(0, 10, 100);
+            grid.DataContext = axis.MultiTicks[0];
+
+## 刻度坐标
+
+此数轴实质就是坐标数组。
+
+由于屏幕（Canvas）纵坐标与习惯坐标相反，所以在Tick类里添加VerticalPosition，在设置纵轴时使用。
+
+坐标更新时，删掉所有坐标值，重新计算并添加。
+
+### Scale改变时
+
+需要重新调用SetValue函数。
 
 ## 类
 
