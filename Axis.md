@@ -2,14 +2,13 @@
 
 绘图区的坐标轴，标题（包括单位）、多种刻度、刻度数值。此项目中的坐标轴，主要是刻度值，其他由使用者在XAML文件中定义，或由转换器计算。
 
-数轴有水平（X轴）和垂直（Y轴）两种。
+数轴有水平（X轴）和垂直（Y轴）两种。数轴有多个不同单位。
 
 数轴位置固定,在图的四边，但是刻度与图形联动。
 
 数轴独立于图型，与图形不在同一个Canvas中，但其显示的刻度线与图形联动。
 
 为了不与其他功能的开发干扰，在tdjSimulate2019解决方案中新建一个Axis项目。专门设计Axis。
-数轴有大小两个不同单位。
 
 ## 用法
 
@@ -64,10 +63,14 @@
 
 设置整个数轴（不是显示部分）的数据范围，并向其添加一个TIckMarks实例。该实例需定义一个刻度单位。
 
-            NumberAxis axis = new NumberAxis("高程（米）");
-            axis.AddTickMarks(1);
-            axis.SetValue(0, 10, 100);
-            grid.DataContext = axis.MultiTicks[0];
+    InitializeComponent();
+    axis = new NumberAxis();
+    axis.AddTickMarks(1);   // 此函数 需在SetValue之前使用，它没有计算刻度线的位置。
+    axis.AddTickMarks(0.5);
+    axis.AddTickMarks(0.1);
+    Scale = 100;
+    axis.SetValue(0, 10, Scale);
+    HorTick.DataContext = axis.MultiTicks[0];
 
 ## 刻度坐标
 
@@ -77,9 +80,9 @@
 
 坐标更新时，删掉所有坐标值，重新计算并添加。
 
-### Scale改变时
+### Scale
 
-需要重新调用SetValue函数。
+比例，数值单位对应的像素数量，Scale改变时需要重新调用SetValue函数。
 
 ## 类
 
