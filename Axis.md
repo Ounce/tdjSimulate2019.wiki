@@ -84,13 +84,54 @@
 
 比例，数值单位对应的像素数量，Scale改变时需要重新调用SetValue函数。
 
-## 类
+# 类
 
-### NumberAxis
+## NumberAxis
 
-### TickMarks
+数轴的后台数据类。
 
-Add函数：只添加刻度线沿数轴方向的坐标。
+### 属性
+
+<table>
+    <tr><th>名称</th><th>描述</th></tr>
+    <tr><th>Graduations</th><th>刻度数组</th></tr>
+</table>
+</br>
+
+### 方法
+
+<table>
+    <tr><th>名称</th><th>功能</th></tr>
+    <tr><th>AddGraduation</th><th>向数轴类中添加一个刻度</th></tr>
+    <tr><th>SetValue</th><th>设置数轴刻度的最大值和最小值、比例，并计算刻度线在数轴上的位置。</th></tr>
+</table>
+</br>
+
+## Graduation
+
+刻度类，保存一个刻度单位，以及相应的刻度线位置。
+
+### 方法
+
+<table>
+    <tr><th>名称</th><th>功能</th></tr>
+    <tr><th>Add</th><th>只添加刻度线沿数轴方向的坐标。</th></tr>
+</table>
+</br>
+
+## Tick
+
+刻度线，刻度线的位置、垂直轴的位置和数值。
+
+### 属性
+
+<table>
+    <tr><th>名称</th><th>描述</th></tr>
+    <tr><th>Position</th><th>水平轴的位置。</th></tr>
+    <tr><th>VerticalPosition</th><th>垂直轴的位置。</th></tr>
+    <tr><th>Text</th><th>数值。</th></tr>
+</table>
+</br>
 
 ## Axis 项目
 
