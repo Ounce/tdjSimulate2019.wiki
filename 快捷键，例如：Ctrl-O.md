@@ -26,4 +26,4 @@
     ......
     <MenuItem Name="OpenFile" Header="打开(_O)..." Command="{x:Static local:MainWindow.CustomRoutedCommandOpenFile}" InputGestureText="Ctrl_O">
 
-Key="O" Modifiers="Ctrl" 无效，替代方案：在需要显示的地方增加：InputGestureText="Ctrl_O"
+Key="O" Modifiers="Ctrl" 无效，替代方案：在需要显示的地方增加：InputGestureText="Ctrl+O"，这里的“Ctrl+O”只具有显示意义。
