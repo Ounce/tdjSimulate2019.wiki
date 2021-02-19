@@ -29,4 +29,4 @@
     <Button x:Name="FileOpenButton" ToolTip="打开项目文件" Height="34" Width="26" Command="{x:Static local:MainWindow.CustomRoutedCommandOpenFile}">
     ......
 
-Key="O" Modifiers="Ctrl" 无效，替代方案：在需要显示的地方增加：InputGestureText="Ctrl+O"，这里的“Ctrl+O”只具有显示意义。
+Key="O" Modifiers="Ctrl" 为快捷键。在需要显示的地方增加：InputGestureText="Ctrl+O"，这个方法只具有显示功能，不能出发快捷键。
