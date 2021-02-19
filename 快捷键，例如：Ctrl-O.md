@@ -30,3 +30,7 @@
     ......
 
 Key="O" Modifiers="Ctrl" 为快捷键。在需要显示的地方增加：InputGestureText="Ctrl+O"，这个方法只具有显示功能，不能出发快捷键。
+
+WPF预定义了一些命令，例如：Open、Save等。使用这些命令时可以省掉后台的定义语句：
+
+    public static RoutedCommand CustomRoutedCommandOpenFile = new RoutedCommand();
