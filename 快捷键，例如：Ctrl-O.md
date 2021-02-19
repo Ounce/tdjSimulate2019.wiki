@@ -36,3 +36,5 @@ WPF预定义了一些命令，例如：Open、Save等。使用这些命令时可
     public static RoutedCommand CustomRoutedCommandOpenFile = new RoutedCommand();
 
 并将命令{x:Static local:MainWindow.CustomRoutedCommandOpenFile}替换为Open、Save等。
+
+参见：微软文档[命令概述](https://docs.microsoft.com/zh-cn/previous-versions/dotnet/netframework-3.5/ms752308(v=vs.90))
